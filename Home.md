@@ -10,7 +10,7 @@ __Preliminary 1__
 ![Preliminary 1 field image and victim location.](wiki/img/PreL1_victims_location.png)
 
 __Preliminary 2__
-![Preliminary 2 field image and victim location.](wiki/img/PreL2_victims_location.png)
+![Preliminary 2 field image and victim location.](wiki/img/PreL2_victims_location.jpg)
 
 ## Submitted maps from teams.  
 
