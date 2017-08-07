@@ -1,5 +1,7 @@
 Welcome to the RC2017RVRL wiki!  
 
+![The group photo.](wiki/img/_RVRL_GroupPhoto.jpg)  
+
 ## Field images and victim locations
 GREEN rectangles mean alive victim location.  
 RED rectangles mean dead victim location.  
@@ -77,6 +79,9 @@ __* Final 2nd run__
 - Yildiz  
 ![Final_2nd_run_yildiz_map.](wiki/img/F2_yildiz_map.png)  
 
+## The white board
+You can know everything from the white board.  
 
+![The white board.](wiki/img/_RVRL_TheWhiteBoard.jpg)  
 
-
+### Updated : 8/Aug./2017  
