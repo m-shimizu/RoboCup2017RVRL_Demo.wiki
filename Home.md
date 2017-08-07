@@ -50,7 +50,7 @@ __* Preliminary 3__
 - Chukyo Rescue B  
 ![Preliminary3_ChukyoRescueB_map.](wiki/img/PreL3_ChukyoRescueB_map.png)  
 - Echoic  
-![Preliminary3_Echoic_map.](wiki/img/PreL3_Echoic_map.png)  
+![Preliminary3_Echoic_map.](wiki/img/PreL3_Echoic_map.jpg)  
 - MRL : No map submitted.  
 - SOSVR  
 ![Preliminary3_SOSVR_map.](wiki/img/PreL3_SOSVR_map.png)  
