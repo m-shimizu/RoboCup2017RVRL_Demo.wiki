@@ -33,7 +33,7 @@ __* Preliminary 1__
 - SOSVR  
 ![Preliminary1_SOSVR_map.](wiki/img/PreL1_SOSVR_map.png)  
 - Yildiz  
-![Preliminary1_Yildiz_map.](wiki/img/PreL1_Yildiz_map.png)  
+![Preliminary1_yildiz_map.](wiki/img/PreL1_yildiz_map.png)  
 
 
 
