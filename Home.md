@@ -1,6 +1,6 @@
 Welcome to the RC2017RVRL wiki!  
 
-## Field images and victime locations
+## Field images and victim locations
 GREEN rectangles mean alive victim location.  
 RED rectangles mean dead victim location.  
 BLUE rectangles mean robot start location.  
@@ -28,61 +28,53 @@ __* Preliminary 1__
 - Chukyo Rescue B : No map submitted.  
 - Echoic  
 ![Preliminary1_Echoic_map.](wiki/img/PreL1_Echoic_map.png)  
-- MRL  
-![Preliminary1_MRL_map.](wiki/img/PreL1_MRL_map.png)  
+- MRL : No map submitted.  
 - SOSVR  
 ![Preliminary1_SOSVR_map.](wiki/img/PreL1_SOSVR_map.png)  
 - Yildiz  
 ![Preliminary1_yildiz_map.](wiki/img/PreL1_yildiz_map.png)  
 
-__* Preliminary 1__
+__* Preliminary 2__
 - Chukyo Rescue A : No map submitted.  
 - Chukyo Rescue B : No map submitted.  
 - Echoic  
-![Preliminary1_Echoic_map.](wiki/img/PreL1_Echoic_map.png)  
+![Preliminary2_Echoic_map.](wiki/img/PreL2_Echoic_map.png)  
 - MRL  
-![Preliminary1_MRL_map.](wiki/img/PreL1_MRL_map.png)  
+![Preliminary2_MRL_map.](wiki/img/PreL2_MRL_map.png)  
 - SOSVR  
-![Preliminary1_SOSVR_map.](wiki/img/PreL1_SOSVR_map.png)  
+![Preliminary2_SOSVR_map.](wiki/img/PreL2_SOSVR_map.png)  
 - Yildiz  
-![Preliminary1_yildiz_map.](wiki/img/PreL1_yildiz_map.png)  
+![Preliminary2_yildiz_map.](wiki/img/PreL2_yildiz_map.png)  
 
-__* Preliminary 1__
+__* Preliminary 3__
 - Chukyo Rescue A : No map submitted.  
-- Chukyo Rescue B : No map submitted.  
+- Chukyo Rescue B  
 - Echoic  
-![Preliminary1_Echoic_map.](wiki/img/PreL1_Echoic_map.png)  
+![Preliminary3_Echoic_map.](wiki/img/PreL3_Echoic_map.png)  
 - MRL  
-![Preliminary1_MRL_map.](wiki/img/PreL1_MRL_map.png)  
+![Preliminary3_MRL_map.](wiki/img/PreL3_MRL_map.png)  
 - SOSVR  
-![Preliminary1_SOSVR_map.](wiki/img/PreL1_SOSVR_map.png)  
+![Preliminary3_SOSVR_map.](wiki/img/PreL3_SOSVR_map.png)  
 - Yildiz  
-![Preliminary1_yildiz_map.](wiki/img/PreL1_yildiz_map.png)  
+![Preliminary3_yildiz_map.](wiki/img/PreL3_yildiz_map.png)  
 
-__* Preliminary 1__
-- Chukyo Rescue A : No map submitted.  
-- Chukyo Rescue B : No map submitted.  
+__* Final 1st run__
+- Chukyo Rescue B  
 - Echoic  
-![Preliminary1_Echoic_map.](wiki/img/PreL1_Echoic_map.png)  
-- MRL  
-![Preliminary1_MRL_map.](wiki/img/PreL1_MRL_map.png)  
+![Final_1st_run_Echoic_map.](wiki/img/F1_Echoic_map.png)  
 - SOSVR  
-![Preliminary1_SOSVR_map.](wiki/img/PreL1_SOSVR_map.png)  
+![Final_1st_run_SOSVR_map.](wiki/img/F1_SOSVR_map.png)  
 - Yildiz  
-![Preliminary1_yildiz_map.](wiki/img/PreL1_yildiz_map.png)  
+![Final_1st_run_yildiz_map.](wiki/img/F1_yildiz_map.png)  
 
-__* Preliminary 1__
-- Chukyo Rescue A : No map submitted.  
-- Chukyo Rescue B : No map submitted.  
+__* Final 2nd run__
+- Chukyo Rescue B  
 - Echoic  
-![Preliminary1_Echoic_map.](wiki/img/PreL1_Echoic_map.png)  
-- MRL  
-![Preliminary1_MRL_map.](wiki/img/PreL1_MRL_map.png)  
+![Final_2nd_run_Echoic_map.](wiki/img/F2_Echoic_map.png)  
 - SOSVR  
-![Preliminary1_SOSVR_map.](wiki/img/PreL1_SOSVR_map.png)  
+![Final_2nd_run_SOSVR_map.](wiki/img/F2_SOSVR_map.png)  
 - Yildiz  
-![Preliminary1_yildiz_map.](wiki/img/PreL1_yildiz_map.png)  
-
+![Final_2nd_run_yildiz_map.](wiki/img/F2_yildiz_map.png)  
 
 
 
