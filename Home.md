@@ -38,17 +38,18 @@ __* Preliminary 2__
 - Chukyo Rescue A : No map submitted.  
 - Chukyo Rescue B : No map submitted.  
 - Echoic  
-![Preliminary2_Echoic_map.](wiki/img/PreL2_Echoic_map.png)  
+![Preliminary2_Echoic_map.](wiki/img/PreL2_Echoic_map.pdf)  
 - MRL  
 ![Preliminary2_MRL_map.](wiki/img/PreL2_MRL_map.png)  
 - SOSVR  
 ![Preliminary2_SOSVR_map.](wiki/img/PreL2_SOSVR_map.png)  
 - Yildiz  
-![Preliminary2_yildiz_map.](wiki/img/PreL2_yildiz_map.png)  
+![Preliminary2_yildiz_map.](wiki/img/PreL2_Yildiz_map.png)  
 
 __* Preliminary 3__
 - Chukyo Rescue A : No map submitted.  
 - Chukyo Rescue B  
+![Preliminary3_ChukyoRescueB_map.](wiki/img/PreL3_ChukyoRescueB_map.tif)  
 - Echoic  
 ![Preliminary3_Echoic_map.](wiki/img/PreL3_Echoic_map.png)  
 - MRL  
@@ -60,6 +61,7 @@ __* Preliminary 3__
 
 __* Final 1st run__
 - Chukyo Rescue B  
+![Final_1st_run_ChukyoRescueB_map.](wiki/img/F1_ChukyoRescueB_map.tif)  
 - Echoic  
 ![Final_1st_run_Echoic_map.](wiki/img/F1_Echoic_map.png)  
 - SOSVR  
@@ -69,6 +71,7 @@ __* Final 1st run__
 
 __* Final 2nd run__
 - Chukyo Rescue B  
+![Final_2nd_run_ChukyoRescueB_map.](wiki/img/F2_ChukyoRescueB_Map.tif)  
 - Echoic  
 ![Final_2nd_run_Echoic_map.](wiki/img/F2_Echoic_map.png)  
 - SOSVR  
