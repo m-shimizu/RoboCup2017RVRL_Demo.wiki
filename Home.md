@@ -6,20 +6,20 @@ RED rectangles mean dead victim location.
 BLUE rectangles mean robot start location.  
 If a field image has just one blue rectanble, 4 robots started from almost same location.  
 
-__Preliminary 1__
-![Preliminary 1 field image and victim location.](wiki/img/PreL1_victims_location.png)
+__Preliminary 1__  
+![Preliminary 1 field image and victim location.](wiki/img/PreL1_victims_location.png)  
 
-__Preliminary 2__
-![Preliminary 2 field image and victim location.](wiki/img/PreL2_victims_location.jpg)
+__Preliminary 2__  
+![Preliminary 2 field image and victim location.](wiki/img/PreL2_victims_location.jpg)  
 
-__Preliminary 3__
-![Preliminary 3 field image and victim location.](wiki/img/PreL3_victims_location.png)
+__Preliminary 3__  
+![Preliminary 3 field image and victim location.](wiki/img/PreL3_victims_location.png)  
 
-__Final 1st run__
-![Final 1st run field image and victim location.](wiki/img/F1_victims_location.jpg)
+__Final 1st run__  
+![Final 1st run field image and victim location.](wiki/img/F1_victims_location.jpg)  
 
-__Final 2nd run__
-![Final 2nd run field image and victim location.](wiki/img/F2_victims_location.png)
+__Final 2nd run__  
+![Final 2nd run field image and victim location.](wiki/img/F2_victims_location.png)  
 
 ## Submitted maps from teams.  
 
