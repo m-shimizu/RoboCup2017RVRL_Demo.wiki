@@ -1,4 +1,4 @@
-Welcome to the RC2017RVRL wiki!  
+Welcome to the RC2017RVRL wiki
 
 ![The group photo.](wiki/img/_RVRL_GroupPhoto.jpg)  
 
